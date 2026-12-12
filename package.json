@@ -1,0 +1,10 @@
+{
+  "name": "amer-karim-semiconductor-doping",
+  "version": "1.0.0",
+  "description": "Doped semiconductors in Arabic: carrier densities from the donors and acceptors, the mass-action law, conductivity and resistivity, and how dilute the doping really is",
+  "main": "lib.js",
+  "scripts": { "test": "node --test" },
+  "keywords": ["physics", "semiconductor", "doping", "conductivity", "arabic", "thanawiya"],
+  "author": "Amer Karim",
+  "license": "MIT"
+}
